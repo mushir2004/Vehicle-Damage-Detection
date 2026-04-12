@@ -1,0 +1,33 @@
+# =========================
+# PYTHON & BACKEND IGNORES
+# =========================
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Python cache (useless background files)
+__pycache__/
+*.pyc
+*.pyo
+
+# =========================
+# NEXT.JS & FRONTEND IGNORES
+# =========================
+# Node modules (The heaviest folder)
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# =========================
+# GENERAL & SECURITY
+# =========================
+# Environment variables (Keep your secrets safe!)
+.env
+.env.local
+
+# OS generated files
+.DS_Store
+Thumbs.db
