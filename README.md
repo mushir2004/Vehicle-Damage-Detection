@@ -11,9 +11,13 @@
 
 ## 📸 Application Interface
 *(Replace this section with an actual screenshot of your beautiful Next.js UI!)*
-> <img src="https://github.com/mushir2004/Car-Damage-App/blob/main/frontend/public/1.png" width="800" alt="UI Screenshot">
-
----
+<table>
+  <tr>
+    <td><img src="https://github.com/mushir2004/Car-Damage-App/blob/main/frontend/public/1.png" width="400" alt="UI Screenshot"></td>
+    <td><img src="https://github.com/mushir2004/Car-Damage-App/blob/main/frontend/public/3.png" width="400" alt="UI Screenshot"></td>
+    <td><img src="https://github.com/mushir2004/Car-Damage-App/blob/main/frontend/public/4.png" width="400" alt="UI Screenshot"></td>
+  </tr>
+</table>
 
 ## 🧠 System Architecture
 
