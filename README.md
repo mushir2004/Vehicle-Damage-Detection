@@ -1,4 +1,4 @@
-# 🚗 AI-Powered Vehicle Damage Assessment & Classification
+#  AI-Powered Vehicle Damage Assessment & Classification
 
 [![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
@@ -9,8 +9,8 @@
 
 ---
 
-## 📸 Application Interface
-*(Replace this section with an actual screenshot of your beautiful Next.js UI!)*
+##  Application Interface
+
 <table>
   <tr>
     <td><img src="https://github.com/mushir2004/Car-Damage-App/blob/main/frontend/public/1.png" width="400" alt="UI Screenshot"></td>
@@ -19,7 +19,7 @@
   </tr>
 </table>
 
-## 🧠 System Architecture
+##  System Architecture
 
 This application utilizes a decoupled, two-tier architecture. The React frontend interacts with a high-performance Python API that orchestrates a multi-stage AI pipeline.
 
