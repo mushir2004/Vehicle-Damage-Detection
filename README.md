@@ -11,7 +11,7 @@
 
 ## 📸 Application Interface
 *(Replace this section with an actual screenshot of your beautiful Next.js UI!)*
-> <img src="/screenshot.png" width="800" alt="UI Screenshot">
+> <img src="https://github.com/mushir2004/Car-Damage-App/blob/main/frontend/public/1.png" width="800" alt="UI Screenshot">
 
 ---
 
